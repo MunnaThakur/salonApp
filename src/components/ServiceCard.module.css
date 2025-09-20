@@ -1,0 +1,42 @@
+.cardContainer {
+  border-radius: 15px;
+  background: linear-gradient(145deg, #fbe1ec, #f9cfe0);
+  padding: 30px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.imageWrapper {
+  overflow: hidden;
+  border-radius: 50%;
+  width: 140px;
+  height: 140px;
+  margin: 0 -15px 15px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.cardContainer:hover img {
+  transform: scale(1.1);
+}
+
+.title {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #000;
+  text-shadow: 1px 1px #fff;
+  background: #fff;
+  /* display: inline-block; */
+  /* padding: 5px 15px; */
+  border-radius: 20px;
+  margin-top: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+  cursor: pointer;
+}

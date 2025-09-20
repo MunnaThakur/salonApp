@@ -1,0 +1,19 @@
+.line {
+  flex: 1;
+  height: 3px;
+  background-color: #000;
+}
+
+.icon {
+  width: 30px;
+  margin: 0 8px;
+}
+
+/* this will horizontally flip the icon */
+.flip {
+  transform: scaleX(-1);
+}
+
+.heading {
+  color: #aa00ff;
+}

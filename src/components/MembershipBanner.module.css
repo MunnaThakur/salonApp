@@ -1,0 +1,54 @@
+.membershipBanner {
+  background: #f7f7f7;
+  border-top: 3px solid #aa00ff;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #aa00ff;
+}
+
+.subTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: #555;
+  margin-top: 8px;
+}
+
+.offerCard {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.offer-card .icon {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.offerCard h4 {
+  color: #aa00ff;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.offerCard p {
+  font-size: 14px;
+  color: #444;
+}
+
+.joinBtn {
+  background: #aa00ff;
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 30px;
+  border-radius: 50px;
+  border: none;
+}
+
+.joinBtn:hover {
+  background: #8800cc;
+}

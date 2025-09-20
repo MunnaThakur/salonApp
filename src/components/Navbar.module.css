@@ -1,0 +1,10 @@
+.stickyNavbar {
+  position: sticky;
+  top: 77px; /* height of your fixed navbar */
+  z-index: 1020;
+}
+
+.navbarStyle{
+  background-color: black;
+  color: white;
+}

@@ -1,0 +1,27 @@
+.whySection {
+  background-color: #f8f9fa;
+}
+
+.textHighlight {
+  color: #AA00FF;
+}
+
+.centerImage {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border: 6px solid #AA00FF;
+}
+.leftHoverCards :hover {
+  /* transform: scale(1.05);
+  transition: transform 0.3s ease; */
+  background: linear-gradient(145deg, #e9c2d2, #eb5390);
+  cursor: finger;
+  color: white;
+}
+.rightHoverCards :hover {
+  /* transition: transform 0.3s ease; */
+  background: linear-gradient(145deg, #e9c2d2, #eb5390);
+  cursor: finger;
+  color: white;
+}
